@@ -124,10 +124,10 @@ Backend engineer specializing in low-latency order routing, exchange connectivit
 
 ## **🏆 Awards**
 
-- **Technical Award** – The 13th International Robot Olympiad (2011)  
-- **2nd Place** – Autonomous Sumo Robot, Robotic Day (2011)  
-- **1st Place** – Autonomous Sumo Robot, Robotic Day (2012)  
-- **1st Place** – Line Follower Robot, Pesta Rakyat Fisika UI (2011)
+- **Technical Award** – The 13th International Robot Olympiad (2011) — [View Certificate](./resource/awards/IRO2011%20-%20Tech%20Awards.pdf)  
+- **2nd Place** – Autonomous Sumo Robot, Robotic Day (2011) — [View Certificate](./resource/awards/Autonomous%20Sumo%20Robot%20-%20May%202011.pdf)  
+- **1st Place** – Autonomous Sumo Robot, Robotic Day (2012) — [View Certificate](./resource/awards/Autonomous%20Sumo%20Robot.pdf)  
+- **1st Place** – Line Follower Robot, Pesta Rakyat Fisika UI (2011) — [View Certificate](./resource/awards/Robot%20Line%20Follower%20-%20Oktober%202011.pdf)
 
 ---
 
