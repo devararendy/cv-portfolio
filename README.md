@@ -48,21 +48,30 @@ Backend engineer specializing in low-latency order routing, exchange connectivit
 
 ## **🏢 Professional Experience**
 
-### **Backend Engineer, Order Routing & Exchange Connectivity**
-**Stockbit.com** | 📍 Jakarta, Indonesia  
-*Dec 2021 – Present*  
+### **Stockbit.com**
+📍 South Jakarta, Jakarta, Indonesia | *Dec 2021 – Present*
+
+#### **Stockbit Squad — Senior Backend Engineer Golang**
+*Oct 2023 – Present*  
+Backend Engineer Go for Online Stock Trading
 - Technical lead / PIC for exchange connectivity initiatives, including RFC design, technical scoping, task breakdown, MR review, release coordination, and go-live support.
-- Own order-related services for transformation, routing, and sending flows across FIX and OUCH integrations, including outgoing/incoming transformers and binary protocol handling.
+- Own order-related services for transformation, routing, and sending flows across FIX and OUCH integrations, including outgoing/incoming and binary protocol handling.
 - Deliver production-ready trading infrastructure with release notes, ArgoCD/Vault configuration, gradual rollouts, alerting, Grafana dashboards, and operational safeguards during market hours.
 - Support market operations through IDX mock trading, morning monitoring, fire drills, on-call incident investigation, and manual data correction for stuck or pending orders.
 - Mentor engineers through onboarding and knowledge-sharing sessions while contributing to the wider trading stack, including risk, margin, settlement bridges, and pre-queue order workflows.
 
-### **Key Achievements**
-- **OUCH protocol adoption (2024–2025):** Designed and implemented the OUCH Order Sender and integration changes, including Router transformers and an encoder/decoder for low-latency trading flows. Rolled out to production gradually from 1% to 100% of traffic.
-- **Faster preload and early launch:** Built a preproduce mechanism that reduced backup-write latency and improved early-market launch timing from milliseconds to microseconds.
+**Key Achievements**
+- **OUCH protocol adoption (2024–2025):** Designed and implemented the OUCH Order Sender and integration changes, including routing and an encoder/decoder for low-latency trading flows. Rolled out to production gradually from 1% to 100% of traffic.
+- **Faster order launching:** Reduced backup-write latency and improved early-market launch timing from milliseconds to microseconds.
 - **Pre Queue Order Generator performance (2026):** Reduced processing time for 100K mixed orders from ~4 minutes 20 seconds to ~30 seconds after parallelization and indexing, without CPU throttling.
-- **FCA market cycle support:** Wrote the RFC and technical design, implemented handling across pre-queue FIX/OUCH launchers and exchange stock workflows, and optimized a sorting slowdown from ~4 seconds to ~1 second.
+- **FCA market cycle support:** Wrote the RFC and technical design, implemented handling across pre-queue FIX/OUCH launchers, and optimized a sorting slowdown from ~4 seconds to ~1 second.
 - **New IDX platform support:** Contributed to FIX design updates and later OUCH version changes required for the new exchange platform.
+
+#### **Coinbit Squad — Lead C++ Team**
+*Dec 2021 – Sep 2023*  
+- Led the C++ engineering team.
+- Created the exchange core (matching engine) in C++17, adopting the LMAX Architecture.
+- Created Unix/Linux-based development tools.
 
 ### **Firmware Engineer**
 **PT Mecoindo - Itron** | 📍 South Cikarang, Indonesia  
