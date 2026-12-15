@@ -67,11 +67,15 @@ Backend Engineer Go for Online Stock Trading
 - **FCA market cycle support:** Wrote the RFC and technical design, implemented handling across pre-queue FIX/OUCH launchers, and optimized a sorting slowdown from ~4 seconds to ~1 second.
 - **New IDX platform support:** Contributed to FIX design updates and later OUCH version changes required for the new exchange platform.
 
+**Tech Stack:** Go (Golang), Bash Script, Kafka, Redis, PostgreSQL, SQL Server, OUCH, FIX, gRPC, Protobuf, AWS EC2, AWS S3, HashiCorp Vault, Docker, GitLab CI/CD, Grafana, ArgoCD, JIRA
+
 #### **Coinbit Squad — Lead C++ Team**
 *Dec 2021 – Sep 2023*  
 - Led the C++ engineering team.
 - Created the exchange core (matching engine) in C++17, adopting the LMAX Architecture.
 - Created Unix/Linux-based development tools.
+
+**Tech Stack:** C++ (C++17), Kafka, Redis, ZeroMQ, RocksDB, MessagePack (msgpack), OUCH, GitLab CI/CD
 
 ### **Firmware Engineer**
 **PT Mecoindo - Itron** | 📍 South Cikarang, Indonesia  
@@ -80,6 +84,8 @@ Backend Engineer Go for Online Stock Trading
 - Created custom Linux builds for embedded systems using Buildroot and Yocto.
 - Built Unix/Linux-based tooling to support device development and deployment.
 
+**Tech Stack:** C++, Python, Bash, Linux, Buildroot, Yocto, Azure CI/CD
+
 ### **Senior R&D Engineer (Team Leader)**
 **Ishaan Informatics Pte. Ltd.** | 📍 Jakarta, Indonesia  
 *Sept 2017 – Jul 2020*  
@@ -87,6 +93,8 @@ Backend Engineer Go for Online Stock Trading
 - Prototyped and validated products such as eTag, BLE Beacon, and ePass, including PCB design, layout, and hardware debugging.
 - Implemented RESTful APIs for interfacing hardware with mobile apps and backend systems.
 - Conducted hardware verification using oscilloscopes, DMMs, and antenna analyzers.
+
+**Tech Stack:** C++, Python, ARM Cortex-M (nRF52), ESP32, ESP8266, AVR, Arduino, EagleCAD, Fusion360, CNC Machine, Oscilloscope, Antenna Analyzer, Digital Multimeter, SMD Soldering, Resin & Silicone Molding
 
 ---
 
@@ -97,10 +105,14 @@ Backend Engineer Go for Online Stock Trading
 *Jan 2016 – Jun 2016*  
 - Developed radio frequency communication devices and battery packs with integrated management systems.
 
+**Tech Stack:** Antenna Analyzer, Digital Multimeter, EagleCAD, LiFePO4, Battery Management System (BMS)
+
 ### **Embedded System Engineer**
 **Homebrew Partner** | 📍 Jakarta, Indonesia  
 *Nov 2014 – Jan 2016*  
 - Designed microcontroller firmware for controlling amateur radio interfaces.
+
+**Tech Stack:** C++, C, AVR Microcontroller, Oscilloscope, Atmel Studio, SMD Soldering
 
 ---
 
